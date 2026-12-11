@@ -1,0 +1,23 @@
+{
+  "name": "Nile Smile — Dental Studio",
+  "short_name": "Nile Smile",
+  "description": "Demo dental studio site: services, prices and online booking in English and Arabic.",
+  "start_url": "/nile-smile/",
+  "scope": "/nile-smile/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fbf6ef",
+  "theme_color": "#0b2e2a",
+  "lang": "en",
+  "dir": "auto",
+  "categories": ["health", "medical", "lifestyle"],
+  "icons": [
+    { "src": "/nile-smile/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/nile-smile/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/nile-smile/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Book a visit", "short_name": "Book", "url": "/nile-smile/book/" },
+    { "name": "Prices", "short_name": "Prices", "url": "/nile-smile/#pricing" }
+  ]
+}
