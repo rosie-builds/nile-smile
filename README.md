@@ -1,8 +1,25 @@
-# Nile Smile — Dental Studio (demo)
+# Nile Smile
 
-A bilingual (English / Egyptian Arabic) dental clinic website and booking web app, built as a portfolio demo with Next.js (App Router) and exported as a static site for GitHub Pages.
+A bilingual English and Egyptian Arabic dental clinic website and booking demo built with Next.js.
 
 **Live demo:** https://rosie-builds.github.io/nile-smile/
+
+## Screenshots
+
+| Desktop home | Full desktop page |
+|---|---|
+| ![Desktop hero showing the Nile Smile homepage](screenshots/01-desktop-hero.jpg) | ![Full desktop page showing the site sections](screenshots/02-desktop-full.jpg) |
+| Desktop homepage | Full page overview |
+
+| Mobile homepage | Arabic RTL layout |
+|---|---|
+| ![Nile Smile homepage on mobile](screenshots/03-mobile-hero.jpg) | ![Arabic right-to-left version of the homepage](screenshots/04-arabic-rtl.jpg) |
+| Mobile hero | Arabic layout |
+
+| Booking flow | Mobile results |
+|---|---|
+| ![The appointment booking flow](screenshots/05-booking.jpg) | ![Mobile view of dental services and results](screenshots/06-mobile-results.jpg) |
+| Booking demo | Mobile services/results |
 
 ## What is in it
 
@@ -49,6 +66,7 @@ public/
   icons/            app icons
   fonts/            self-hosted Manrope + El Messiri
   sw.js, manifest.webmanifest
+screenshots/         verified desktop and mobile screenshots used above
 ```
 
 ## Deploy
